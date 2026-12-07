@@ -114,3 +114,13 @@ Tap any unshifted key twice in a row to type its `Shift` counterpart without hol
 - `Pyidaungsu_DoubleTap.png` — 16x16 layout icon.
 - `reference/` — Reference layouts (`Pyidaungsu MM.km2`, `ZawCode.kms`, and rule dump).
 - `tools/dump_km2.py` — Helper script to inspect `.km2` binary rules.
+
+---
+
+I'm so broke and have lost a lot of hopes and dreams in my 20s. If this was useful somehow, please help me out by donating some leftover coins. Thank you!
+
+**EVM address**
+`0xB3E0f368Eb455f04F17C4bAac6D8a37886569Cf6`
+
+**SOL address**
+`CFHhH9DZEtMABn9ZxRwrSQ9cWmVmrCVpJNsHHQtsBm5U`
