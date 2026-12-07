@@ -53,6 +53,8 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout for **KeyMagic (v2 & v3)** w
    | `,` | , | ၊ |
    | `.` | . | ။ |
    | `/` | / | ? |
+   | `-` | - | _ |
+   | `=` | = | + |
 
 2. **Triple-Tap Revert for Consonants & Numbers**
    When you need a real doubled consonant or number (such as `တတိယ`, `ကက`, `၁၁`, `၇၇`), tap the key a **3rd time** to revert back (e.g. `www` $\rightarrow$ `တတ`, `777` $\rightarrow$ `၇၇`).
@@ -82,6 +84,7 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout for **KeyMagic (v2 & v3)** w
 ## Project Files
 - `Pyidaungsu_DoubleTap.kms` / `Pyidaungsu_DoubleTap.km2` — Standard layout (KM2 v1.4, `...` $\rightarrow$ `..`).
 - `Pyidaungsu_DoubleTap_Smart.kms` / `Pyidaungsu_DoubleTap_Smart.km2` — Smart variant (KM2 v1.4, `...` $\rightarrow$ `...` three ASCII dots).
+- `Pyidaungsu_DoubleTap_Minimalist.kms` / `Pyidaungsu_DoubleTap_Minimalist.km2` — Minimalist variant (KM2 v1.4, essential double-taps only: `ြြ` $\rightarrow$ `ဲ`, `ျျ` $\rightarrow$ `ှ`, `ိိ` $\rightarrow$ `ီ`, `််` $\rightarrow$ `္`, `ါါ` $\rightarrow$ `ွ`, `့့` $\rightarrow$ `ံ`, and `တတ` $\rightarrow$ `ဝ`).
 - `Pyidaungsu_DoubleTap.png` — 16x16 layout icon.
 - `reference/` — Reference layouts (`Pyidaungsu MM.km2`, `ZawCode.kms`, and rule dump).
 - `tools/dump_km2.py` — Helper script to inspect `.km2` binary rules.

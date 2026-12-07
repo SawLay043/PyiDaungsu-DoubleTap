@@ -55,6 +55,8 @@ U1051 + ("DT_BS") + '\\' => U104F + U104F
 U104A + ("DT_CM") + ',' => U002C + U002C
 U104B + ("DT_PD") + '.' => U002E + U002E
 U003F + ("DT_SL") + '/' => U002F + U002F
+U005F + ("DT_MN") + '-' => U002D + U002D
+U002B + ("DT_EQ") + '=' => U003D + U003D
 
 // Triple-tap revert for consonant pairs (so real doubled consonants like တတိယ, ကက, မမ still work)
 U1008 + ("DT_Q") + 'q' => U1006 + U1006
@@ -93,6 +95,8 @@ U104F + '\\' => U1051 + ("DT_BS")
 U002C + ("S_CM") + ',' => U104A + ("DT_CM")
 U002E + ("S_PD") + '.' => U104B + ("DT_PD")
 U002F + ("S_SL") + '/' => U003F + ("DT_SL")
+U002D + ("S_MN") + '-' => U005F + ("DT_MN")
+U003D + ("S_EQ") + '=' => U002B + ("DT_EQ")
 
 // Double-tap after pre-vowel 'ေ' (U1031): e.g. a + w + w => ဝေ
 U1006 + U1031 + 'q' => U1008 + U1031
@@ -180,6 +184,8 @@ U102B + 'm' => U1026
 ',' => U002C + ("S_CM")
 '.' => U002E + ("S_PD")
 '/' => U002F + ("S_SL")
+'-' => U002D + ("S_MN")
+'=' => U003D + ("S_EQ")
 
 // Numpad digits
 <VK_NUMPAD0> => U1040

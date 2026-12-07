@@ -1,0 +1,157 @@
+/*
+@NAME = "Pyidaungsu MM (Double Tap Minimalist)"
+@FONTFAMILY = "Pyidaungsu, Myanmar3"
+@DESCRIPTION = "Pyidaungsu MM Unicode Layout - Essential double-taps only (ြြ->ဲ, ျျ->ှ, ိိ->ီ, ််->္, ါါ->ွ, ့့->ံ, တတ->ဝ)"
+@ICON = "Pyidaungsu_DoubleTap.png"
+@TRACK_CAPSLOCK = "false"
+@SMART_BACKSPACE = "false"
+@EAT_KEYS = "false"
+@US_LAYOUT_BASED = "true"
+*/
+
+// Character sets (matching Pyidaungsu MM.km2)
+$tall_aa_cons = U1001 + U1002 + U1004 + U1012 + U1015 + U101D
+$u_keys = "kl"
+$u_chars = U102F + U1030
+$i_keys = "dD"
+$i_chars = U102D + U102E
+$ai_keys = "JH"
+$ai_chars = U1032 + U1036
+$aa_keys = "gm"
+$aa_chars = U102B + U102C
+$virama_keys = "fF"
+$virama_chars = U103A + U1039
+$num_guard_keys = "mgdDklJHh;"
+$num_guard_chars = U102C + U102B + U102D + U102E + U102F + U1030 + U1032 + U1036 + U1037 + U1038
+$ya_ra_keys = "sj"
+$ya_ra_chars = U103B + U103C
+$num_keys = "1234567890"
+$num_chars = U1041 + U1042 + U1043 + U1044 + U1045 + U1046 + U1047 + U1048 + U1049 + U1040
+$base_keys = "qwertyuiop[QWOP|`~!@#$%^&:zxcvbnZXCVBNAKL"
+$base_chars = U1006 + U1010 + U1014 + U1019 + U1021 + U1015 + U1000 + U1004 + U101E + U1005 + \
+              U101F + U1008 + U101D + U103F + U100F + U1051 + U1050 + U100E + U100D + U1052 + \
+              U100B + U1053 + U1054 + U1055 + U101B + U1002 + U1016 + U1011 + U1001 + U101C + \
+              U1018 + U100A + U1007 + U100C + U1003 + U1020 + U101A + U1009 + U1017 + U1012 + U1013
+$medial_keys = "sjGS"
+$medial_chars = U103B + U103C + U103D + U103E
+
+// ============================================================
+// Minimalist Double-Tap Rules (Essential medials/vowels + တတ->ဝ)
+// ============================================================
+
+// Triple-tap revert for တတ->ဝ
+U101D + ("DT_W") + 'w' => U1010 + U1010
+U101D + U1031 + ("DT_W") + 'w' => U1010 + U1031 + U1010
+
+// Double-tap 'w' (တ + တ => ဝ, and ေ + တ + တ => ဝေ)
+U1010 + U1031 + 'w' => U101D + U1031 + ("DT_W")
+U1010 + 'w' => U101D + ("DT_W")
+
+// Essential conflict-free medial, vowel & sign double-taps
+U1005 + U25CC + U103B + 's' => U1005 + U103E
+U103B + U1031 + 's' => U103E + U1031
+U103B + 's' => U103E
+U102D + 'd' => U102E
+U103A + 'f' => U1039
+U102B + 'g' => U103D
+U1037 + 'h' => U1036
+U101E + U25CC + U103C + 'j' => U101E + U1032
+U101E + U1031 + U25CC + U103C + 'j' => U101E + U1031 + U1032
+U103C + U1031 + 'j' => U1031 + U1032
+U103C + 'j' => U1032
+
+// ============================================================
+// Base Pyidaungsu MM Rules
+// ============================================================
+
+'g' => U102B
+'m' => U102C
+'d' => U102D
+'D' => U102E
+'k' => U102F
+'l' => U1030
+'a' => U200C + U1031
+'J' => U1032
+'H' => U1036
+'h' => U1037
+';' => U1038
+'f' => U103A
+'F' => U1039
+'E' => U1023
+'T' => U1024
+'U' => U1025
+'M' => U1026
+'{' => U1027
+']' => U1029
+'}' => U102A
+'Y' => U104C
+'I' => U104D
+'R' => U104E + U1004 + U103A + U1038
+'\\' => U104F
+'<' => U104A
+'>' => U104B
+
+<VK_NUMPAD0> => U1040
+<VK_NUMPAD1> => U1041
+<VK_NUMPAD2> => U1042
+<VK_NUMPAD3> => U1043
+<VK_NUMPAD4> => U1044
+<VK_NUMPAD5> => U1045
+<VK_NUMPAD6> => U1046
+<VK_NUMPAD7> => U1047
+<VK_NUMPAD8> => U1048
+<VK_NUMPAD9> => U1049
+
+$num_keys[*] => $num_chars[$1]
+$base_keys[*] => $base_chars[$1]
+$medial_keys[*] => $medial_chars[$1]
+
+U200C + U1031 + $base_keys[*] => $base_chars[$3] + U1031
+U1031 + U1039 + $base_keys[*] => U1039 + $base_chars[$3] + U1031
+U1031 + $medial_keys[*] => $medial_chars[$2] + U1031
+
+U101E + 'j' => U101E + U25CC + U103C
+U101E + U1031 + 'j' => U101E + U1031 + U25CC + U103C
+U1025 + 'D' => U1025 + U25CC + U102E
+U1025 + 'f' => U1025 + U25CC + U103A
+U1005 + 's' => U1005 + U25CC + U103B
+U1005 + U1031 + 's' => U1005 + U1031 + U25CC + U103B
+
+$tall_aa_cons[*] + U1031 + 'm' => $tall_aa_cons[$1] + U1031 + U102B
+$tall_aa_cons[*] + 'm' => $tall_aa_cons[$1] + U102B
+U1039 + $tall_aa_cons[*] + 'm' => U1039 + $tall_aa_cons[$2] + U102C
+U1012 + U1039 + U1012 + 'm' => U1012 + U1039 + U1012 + U102B
+U1012 + U1039 + U1013 + 'm' => U1012 + U1039 + U1013 + U102B
+
+$u_chars[*] + $i_keys[*] => $i_chars[$2] + $1
+$ai_chars[*] + $u_keys[*] => $u_chars[$2] + $1
+$ai_chars[*] + $i_keys[*] => $i_chars[$2] + $1
+U1037 + $i_keys[*] => $i_chars[$2] + $1
+U1037 + $ai_keys[*] => $ai_chars[$2] + $1
+U1037 + $aa_keys[*] => $aa_chars[$2] + $1
+U1036 + 'J' => U1032 + U1036
+U1038 + 'h' => U1037 + U1038
+U103A + 'h' => U1037 + U103A
+
+U1040 + $base_chars[*] + $virama_keys[*] => U1040 + U25CC + $base_chars[$2] + $virama_chars[$3]
+U1047 + $base_chars[*] + $virama_keys[*] => U1047 + U25CC + $base_chars[$2] + $virama_chars[$3]
+U1040 + $num_guard_keys[*] => U1040 + U25CC + $num_guard_chars[$2]
+U1047 + $num_guard_keys[*] => U1047 + U25CC + $num_guard_chars[$2]
+U1044 + U1004 + U103A + ';' => U1044 + U25CC + U1004 + U103A + U1038
+
+U103D + $ya_ra_keys[*] => $ya_ra_chars[$2] + $1
+U103E + $ya_ra_keys[*] => $ya_ra_chars[$2] + $1
+U103E + 'G' => U103D + U103E
+U103D + U103E + $ya_ra_keys[*] => $ya_ra_chars[$3] + $1 + $2
+U103D + U1031 + $ya_ra_keys[*] => $ya_ra_chars[$3] + $1 + $2
+U103E + U1031 + $ya_ra_keys[*] => $ya_ra_chars[$3] + $1 + $2
+U103E + U1031 + 'G' => U103D + $1 + $2
+U103D + U103E + U1031 + $ya_ra_keys[*] => $ya_ra_chars[$4] + $1 + $2 + $3
+
+U1037 + U103A + <VK_BACK> => U103A
+U200C + U1031 + <VK_BACK> => NULL
+$base_chars[*] + U1031 + <VK_BACK> => U200C + U1031
+$medial_chars[*] + U1031 + <VK_BACK> => U1031
+U1039 + $base_chars[*] + U1031 + <VK_BACK> => U1031
+U1039 + $base_chars[*] + <VK_BACK> => NULL
+U104E + U1004 + U103A + U1038 + <VK_BACK> => NULL
