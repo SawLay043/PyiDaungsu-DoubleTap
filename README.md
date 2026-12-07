@@ -1,0 +1,72 @@
+# Pyidaungsu MM (Double Tap) for KeyMagic
+
+A **Pyidaungsu MM** Myanmar Unicode keyboard layout for **KeyMagic (v2 & v3)** where **every unshifted key double-taps to its `Shift` character**, while preserving all standard Pyidaungsu MM reordering, dotted-circle guards, and smart backspace rules.
+
+## Features
+
+1. **Double-Tap to Shift Character**
+   Tap any unshifted key twice in a row to type its `Shift` counterpart without holding `Shift`:
+
+   | Key | 1st Tap | 2nd Tap (Double-Tap) |
+   | --- | --- | --- |
+   | `q` | ဆ | ဈ |
+   | `w` | တ | ဝ |
+   | `e` | န | ဣ |
+   | `r` | မ | ၎င်း |
+   | `t` | အ | ဤ |
+   | `y` | ပ | ၌ |
+   | `u` | က | ဥ |
+   | `i` | င | ၍ |
+   | `o` | သ | ဿ |
+   | `p` | စ | ဏ |
+   | `[` | ဟ | ဧ |
+   | `]` | ဩ | ဪ |
+   | `a` | ေ | ဗ |
+   | `s` | ျ | ှ |
+   | `d` | ိ | ီ |
+   | `f` | ် | ္ |
+   | `g` | ါ | ွ |
+   | `h` | ့ | ံ |
+   | `j` | ြ | ဲ |
+   | `k` | ု | ဒ |
+   | `l` | ူ | ဓ |
+   | `;` | း | ဂ |
+   | `z` | ဖ | ဇ |
+   | `x` | ထ | ဌ |
+   | `c` | ခ | ဃ |
+   | `v` | လ | ဠ |
+   | `b` | ဘ | ယ |
+   | `n` | ည | ဉ |
+   | `m` | ာ / ါ | ဦ |
+
+2. **Triple-Tap Revert for Consonants**
+   When you need a real doubled consonant (such as `တတိယ`, `ကက`, `မမ`), tap the key a **3rd time** to revert back to the doubled consonant (e.g. `www` $\rightarrow$ `တတ`, `uuu` $\rightarrow$ `ကက`).
+   - Guarded by internal switches (`DT_*`) so typing `Shift+w` followed by `w` (`ဝတ`) does **not** trigger the revert.
+
+3. **Pre-Vowel `ေ` + Double-Tap**
+   Typing `ေ` (`a`) followed by a doubled consonant reorders properly (e.g. `aww` $\rightarrow$ `ဝေ`).
+
+4. **Full Pyidaungsu MM Compatibility**
+   - Automatic `ါ` / `ာ` selection after `ခ ဂ င ဒ ပ ဝ`.
+   - Standard medial and vowel reordering (`ျ ြ ွ ှ`, `ိ ီ ု ူ ဲ ံ ့ း`).
+   - Dotted-circle (`◌`) guards and Smart Backspace rules.
+   - Compiled in **KM2 v1.4** format for full compatibility with **KeyMagic v2** (as well as KeyMagic v3).
+
+## How to Use
+
+### KeyMagic v2 (Windows)
+1. Download or locate [`Pyidaungsu_DoubleTap.km2`](Pyidaungsu_DoubleTap.km2).
+2. Open **KeyMagic** from the system tray.
+3. Add/import `Pyidaungsu_DoubleTap.km2`.
+4. Switch your active layout to **Pyidaungsu MM (Double Tap)**.
+
+### KeyMagic v3
+1. Open **KeyMagic 3** $\rightarrow$ **Keyboards** $\rightarrow$ **Add / Import**.
+2. Select `Pyidaungsu_DoubleTap.km2` (or open `Pyidaungsu_DoubleTap.kms` in **Create Keyboard** $\rightarrow$ **Convert & Import**).
+
+## Project Files
+- `Pyidaungsu_DoubleTap.kms` — KeyMagic Script source file.
+- `Pyidaungsu_DoubleTap.km2` — Compiled binary layout (KM2 v1.4, ready for KeyMagic v2 & v3).
+- `Pyidaungsu_DoubleTap.png` — 16x16 layout icon.
+- `reference/` — Reference layouts (`Pyidaungsu MM.km2`, `ZawCode.kms`, and rule dump).
+- `tools/dump_km2.py` — Helper script to inspect `.km2` binary rules.
