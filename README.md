@@ -9,6 +9,14 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout for **KeyMagic (v2 & v3)** w
 
    | Key | 1st Tap | 2nd Tap (Double-Tap) |
    | --- | --- | --- |
+   | `` ` `` | ၐ | ဎ |
+   | `1` | ၁ | ဍ |
+   | `2` | ၂ | ၒ |
+   | `3` | ၃ | ဋ |
+   | `4` | ၄ | ၓ |
+   | `5` | ၅ | ၔ |
+   | `6` | ၆ | ၕ |
+   | `7` | ၇ | ရ |
    | `q` | ဆ | ဈ |
    | `w` | တ | ဝ |
    | `e` | န | ဣ |
@@ -21,6 +29,7 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout for **KeyMagic (v2 & v3)** w
    | `p` | စ | ဏ |
    | `[` | ဟ | ဧ |
    | `]` | ဩ | ဪ |
+   | `\` | ၏ | ၑ |
    | `a` | ေ | ဗ |
    | `s` | ျ | ှ |
    | `d` | ိ | ီ |
@@ -39,12 +48,12 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout for **KeyMagic (v2 & v3)** w
    | `n` | ည | ဉ |
    | `m` | ာ / ါ | ဦ |
 
-2. **Triple-Tap Revert for Consonants**
-   When you need a real doubled consonant (such as `တတိယ`, `ကက`, `မမ`), tap the key a **3rd time** to revert back to the doubled consonant (e.g. `www` $\rightarrow$ `တတ`, `uuu` $\rightarrow$ `ကက`).
-   - Guarded by internal switches (`DT_*`) so typing `Shift+w` followed by `w` (`ဝတ`) does **not** trigger the revert.
+2. **Triple-Tap Revert for Consonants & Numbers**
+   When you need a real doubled consonant or number (such as `တတိယ`, `ကက`, `၁၁`, `၇၇`), tap the key a **3rd time** to revert back (e.g. `www` $\rightarrow$ `တတ`, `777` $\rightarrow$ `၇၇`).
+   - Guarded by internal switches (`DT_*`) so typing `Shift+w` followed by `w` (`ဝတ`) or `Shift+7` followed by `7` (`ရ၇`) does **not** trigger the revert.
 
 3. **Pre-Vowel `ေ` + Double-Tap**
-   Typing `ေ` (`a`) followed by a doubled consonant reorders properly (e.g. `aww` $\rightarrow$ `ဝေ`).
+   Typing `ေ` (`a`) followed by a doubled key reorders properly (e.g. `aww` $\rightarrow$ `ဝေ`, `a77` $\rightarrow$ `ရေ`).
 
 4. **Full Pyidaungsu MM Compatibility**
    - Automatic `ါ` / `ာ` selection after `ခ ဂ င ဒ ပ ဝ`.
