@@ -83,7 +83,7 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout for **KeyMagic (v2 & v3)** w
 
 ## Project Files
 - `Pyidaungsu_DoubleTap.kms` / `Pyidaungsu_DoubleTap.km2` — Standard layout (KM2 v1.4, `...` $\rightarrow$ `..`).
-- `Pyidaungsu_DoubleTap_Smart.kms` / `Pyidaungsu_DoubleTap_Smart.km2` — Smart variant (KM2 v1.4, `...` $\rightarrow$ `...` three ASCII dots).
+- `Pyidaungsu_DoubleTap_Smart.kms` / `Pyidaungsu_DoubleTap_Smart.km2` — Smart variant (KM2 v1.4, `...` $\rightarrow$ `...` three ASCII dots, plus smart auto-corrections: `ေ`+`၇`/`၀`/`၈` $\rightarrow$ `ရေ`/`ဝေ`/`ဂေ`, `၇`/`၀`/`၈` + vowel/medial/a-thet $\rightarrow$ `ရ`/`ဝ`/`ဂ`, `ါ` (`g`) after `ျ`/`ြ` $\rightarrow$ `ွ` for `ကြွေ`/`ကျွေး`, `ဦ` $\rightarrow$ `ဦ`, `ဥ်`/`ဥာ` $\rightarrow$ `ဉ်`/`ဉာ`, `စျ` $\rightarrow$ `ဈ`, `သြ` $\rightarrow$ `ဩ`, `၄င်း` $\rightarrow$ `၎င်း`).
 - `Pyidaungsu_DoubleTap_Minimalist.kms` / `Pyidaungsu_DoubleTap_Minimalist.km2` — Minimalist variant (KM2 v1.4, essential double-taps only: `ြြ` $\rightarrow$ `ဲ`, `ျျ` $\rightarrow$ `ှ`, `ိိ` $\rightarrow$ `ီ`, `််` $\rightarrow$ `္`, `ါါ` $\rightarrow$ `ွ`, `့့` $\rightarrow$ `ံ`, and `တတ` $\rightarrow$ `ဝ`).
 - `Pyidaungsu_DoubleTap.png` — 16x16 layout icon.
 - `reference/` — Reference layouts (`Pyidaungsu MM.km2`, `ZawCode.kms`, and rule dump).

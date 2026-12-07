@@ -1,7 +1,7 @@
 /*
 @NAME = "Pyidaungsu MM (Double Tap Smart)"
 @FONTFAMILY = "Pyidaungsu, Myanmar3"
-@DESCRIPTION = "Pyidaungsu MM Unicode Layout - Every key double-taps to its Shift character"
+@DESCRIPTION = "Pyidaungsu MM Smart Unicode Layout - Double-Tap + Smart auto-corrections"
 @ICON = "Pyidaungsu_DoubleTap.png"
 @TRACK_CAPSLOCK = "false"
 @SMART_BACKSPACE = "false"
@@ -140,7 +140,7 @@ U102D + 'd' => U102E
 U103A + 'f' => U1039
 U102B + 'g' => U103D
 U1037 + 'h' => U1036
-U101E + U25CC + U103C + 'j' => U101E + U1032
+U1029 + ("DT_OJ") + 'j' => U101E + U1032
 U101E + U1031 + U25CC + U103C + 'j' => U101E + U1031 + U1032
 U103C + U1031 + 'j' => U1031 + U1032
 U103C + 'j' => U1032
@@ -210,12 +210,14 @@ U1031 + U1039 + $base_keys[*] => U1039 + $base_chars[$3] + U1031
 U1031 + $medial_keys[*] => $medial_chars[$2] + U1031
 
 // Dotted-circle (U25CC) guards
-U101E + 'j' => U101E + U25CC + U103C
+U101E + 'j' => U1029 + ("DT_OJ")
 U101E + U1031 + 'j' => U101E + U1031 + U25CC + U103C
-U1025 + 'D' => U1025 + U25CC + U102E
-U1025 + 'f' => U1025 + U25CC + U103A
-U1005 + 's' => U1005 + U25CC + U103B
-U1005 + U1031 + 's' => U1005 + U1031 + U25CC + U103B
+U1025 + 'D' => U1026
+U1025 + 'f' => U1009 + U103A
+U1025 + 'm' => U1009 + U102C
+U1025 + U1039 + $base_chars[*] => U1009 + U1039 + $base_chars[$2]
+U1005 + 's' => U1008
+U1005 + U1031 + 's' => U1008 + U1031
 
 // Tall aa (ါ) vs round aa (ာ)
 $tall_aa_cons[*] + U1031 + 'm' => $tall_aa_cons[$1] + U1031 + U102B
@@ -235,12 +237,28 @@ U1036 + 'J' => U1032 + U1036
 U1038 + 'h' => U1037 + U1038
 U103A + 'h' => U1037 + U103A
 
-// Digit + consonant/vowel guards (၀ / ၇ / ၄)
-U1040 + $base_chars[*] + $virama_keys[*] => U1040 + U25CC + $base_chars[$2] + $virama_chars[$3]
-U1047 + $base_chars[*] + $virama_keys[*] => U1047 + U25CC + $base_chars[$2] + $virama_chars[$3]
-U1040 + $num_guard_keys[*] => U1040 + U25CC + $num_guard_chars[$2]
-U1047 + $num_guard_keys[*] => U1047 + U25CC + $num_guard_chars[$2]
-U1044 + U1004 + U103A + ';' => U1044 + U25CC + U1004 + U103A + U1038
+// Smart: ေ + ၀/၇/၈ => ဝေ/ရေ/ဂေ (no Burmese word uses ေ + digit)
+U200C + U1031 + '0' => U101D + U1031
+U200C + U1031 + '7' => U101B + U1031
+U200C + U1031 + '8' => U1002 + U1031
+// Smart: ၀/၇/၈ + vowel/medial/a-thet => ဝ/ရ/ဂ
+U1040 + 'm' => U101D + U102B
+U1048 + 'm' => U1002 + U102B
+U1040 + $num_guard_keys[*] => U101D + $num_guard_chars[$2]
+U1047 + $num_guard_keys[*] => U101B + $num_guard_chars[$2]
+U1048 + $num_guard_keys[*] => U1002 + $num_guard_chars[$2]
+U1040 + $medial_keys[*] => U101D + $medial_chars[$2]
+U1047 + $medial_keys[*] => U101B + $medial_chars[$2]
+U1048 + $medial_keys[*] => U1002 + $medial_chars[$2]
+U1040 + $base_chars[*] + $virama_keys[*] => U101D + $base_chars[$2] + $virama_chars[$3]
+U1047 + $base_chars[*] + $virama_keys[*] => U101B + $base_chars[$2] + $virama_chars[$3]
+U1048 + $base_chars[*] + $virama_keys[*] => U1002 + $base_chars[$2] + $virama_chars[$3]
+U1044 + U1004 + U103A + ';' => U104E + U1004 + U103A + U1038
+// Smart: ါ (g) after ျ/ြ (or ျေ/ြေ) => ွ (e.g. ကြွေ, ကျွေး)
+U103B + 'g' => U103B + U103D
+U103C + 'g' => U103C + U103D
+U103B + U1031 + 'g' => U103B + U103D + U1031
+U103C + U1031 + 'g' => U103C + U103D + U1031
 
 // Medial ordering
 U103D + $ya_ra_keys[*] => $ya_ra_chars[$2] + $1
