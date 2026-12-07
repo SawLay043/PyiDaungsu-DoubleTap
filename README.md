@@ -77,8 +77,8 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout for **KeyMagic (v2 & v3)** w
 2. Select `Pyidaungsu_DoubleTap.km2` (or open `Pyidaungsu_DoubleTap.kms` in **Create Keyboard** $\rightarrow$ **Convert & Import**).
 
 ## Project Files
-- `Pyidaungsu_DoubleTap.kms` — KeyMagic Script source file.
-- `Pyidaungsu_DoubleTap.km2` — Compiled binary layout (KM2 v1.4, ready for KeyMagic v2 & v3).
+- `Pyidaungsu_DoubleTap.kms` / `Pyidaungsu_DoubleTap.km2` — Standard layout (KM2 v1.4, `...` $\rightarrow$ `..`).
+- `Pyidaungsu_DoubleTap_Smart.kms` / `Pyidaungsu_DoubleTap_Smart.km2` — Smart variant (KM2 v1.4, `...` $\rightarrow$ `...` three ASCII dots).
 - `Pyidaungsu_DoubleTap.png` — 16x16 layout icon.
 - `reference/` — Reference layouts (`Pyidaungsu MM.km2`, `ZawCode.kms`, and rule dump).
 - `tools/dump_km2.py` — Helper script to inspect `.km2` binary rules.
