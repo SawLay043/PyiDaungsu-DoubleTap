@@ -117,7 +117,7 @@ Tap any unshifted key twice in a row to type its `Shift` counterpart without hol
 
 ---
 
-I'm so broke and have lost a lot of hopes and dreams in my 20s. If this was useful somehow, please help me out by donating some leftover coins. Thank you!
+I love creations, freedom, and helping out communities. I'm so broke and have lost a lot of hopes and dreams in my 20s. If this was useful somehow, please help me out by donating some leftover coins. Thank you!
 
 **EVM address**
 `0xB3E0f368Eb455f04F17C4bAac6D8a37886569Cf6`
