@@ -72,7 +72,7 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout for **KeyMagic (v2 & v3)** w
 3. Add/import `Pyidaungsu_DoubleTap.km2`.
 4. Switch your active layout to **Pyidaungsu MM (Double Tap)**.
 
-### KeyMagic v3
+### KeyMagic v3 (untested)
 1. Open **KeyMagic 3** $\rightarrow$ **Keyboards** $\rightarrow$ **Add / Import**.
 2. Select `Pyidaungsu_DoubleTap.km2` (or open `Pyidaungsu_DoubleTap.kms` in **Create Keyboard** $\rightarrow$ **Convert & Import**).
 
