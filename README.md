@@ -47,6 +47,9 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout for **KeyMagic (v2 & v3)** w
    | `b` | ဘ | ယ |
    | `n` | ည | ဉ |
    | `m` | ာ / ါ | ဦ |
+   | `,` | , | ၊ |
+   | `.` | . | ။ |
+   | `/` | / | ? |
 
 2. **Triple-Tap Revert for Consonants & Numbers**
    When you need a real doubled consonant or number (such as `တတိယ`, `ကက`, `၁၁`, `၇၇`), tap the key a **3rd time** to revert back (e.g. `www` $\rightarrow$ `တတ`, `777` $\rightarrow$ `၇၇`).
