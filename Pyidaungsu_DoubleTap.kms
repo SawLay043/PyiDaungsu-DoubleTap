@@ -50,9 +50,9 @@ U101B + ("DT_7") + '7' => U1047 + U1047
 U100E + ("DT_GR") + '`' => U1050 + U1050
 U1051 + ("DT_BS") + '\\' => U104F + U104F
 // Allow typing unshifted + shifted together (e.g. . + Shift+. => .။)
-U002C + <VK_OEM_COMMA & VK_SHIFT> => U002C + U104A
-U002E + <VK_OEM_PERIOD & VK_SHIFT> => U002E + U104B
-U002F + <VK_OEM_2 & VK_SHIFT> => U002F + U003F
+U002C + '<' => U002C + U104A
+U002E + '>' => U002E + U104B
+U002F + '?' => U002F + U003F
 
 U104A + ("DT_CM") + <VK_OEM_COMMA> => U002C + U002C
 U104B + ("DT_PD") + <VK_OEM_PERIOD> => U002E + U002E
