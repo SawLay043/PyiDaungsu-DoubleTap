@@ -17,6 +17,9 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout for **KeyMagic (v2 & v3)** w
    | `5` | ၅ | ၔ |
    | `6` | ၆ | ၕ |
    | `7` | ၇ | ရ |
+   | `8` | ၈ | * |
+   | `9` | ၉ | ( |
+   | `0` | ၀ | ) |
    | `q` | ဆ | ဈ |
    | `w` | တ | ဝ |
    | `e` | န | ဣ |
