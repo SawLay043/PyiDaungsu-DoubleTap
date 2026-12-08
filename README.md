@@ -25,7 +25,7 @@ In addition to all double-tap shortcuts, the **Smart** version automatically fix
   - **`်` / `ံ` / `း` + single `m` $\rightarrow$ `ဦ`:** e.g. `ကြည့်` + `m;` $\rightarrow$ **`ကြည့်ဦး`**, `သွား` + `m;` $\rightarrow$ **`သွားဦး`**.
   - **`j` (`ြ`) after non-`ြ` consonants $\rightarrow$ `ဲ`:** e.g. `ej` $\rightarrow$ **`နဲ`**, `tj` $\rightarrow$ **`အဲ`**, `vj` $\rightarrow$ **`လဲ`**, `7j` $\rightarrow$ **`ရဲ`**.
   - **`s` (`ျ`) after `ရ` / `ည` / `ဝ` / `ယ` $\rightarrow$ `ှ`:** e.g. `7s` $\rightarrow$ **`ရှ`**, `ns` $\rightarrow$ **`ညှ`**, `a7s` $\rightarrow$ **`ရှေ`** (`န` kept for `နျူကလီးယား`).
-  - **`h` (`့`) after non-final consonants (`ခ စ ဆ ဇ ထ ဓ ဘ ရ လ ဝ သ ဟ အ`) $\rightarrow$ `ံ`:** e.g. `ph` $\rightarrow$ **`စံ`**, `qh` $\rightarrow$ **`ဆံ`**, `th` $\rightarrow$ **`အံ`**, `thh` $\rightarrow$ **`အံ့`** (while `aph` $\rightarrow$ **`စေ့`** and `ကြည့်`/`သင့်` stay untouched).
+  - **`h` (`့`) after any consonant $\rightarrow$ `ံ`:** e.g. `uh` $\rightarrow$ **`ကံ`**, `ph` $\rightarrow$ **`စံ`**, `qh` $\rightarrow$ **`ဆံ`**, `th` $\rightarrow$ **`အံ`**, `thh` $\rightarrow$ **`အံ့`** (while `aph` $\rightarrow$ **`စေ့`**; type `်` before `့` for `့်`, e.g. `ujnfh` $\rightarrow$ **`ကြည့်`**).
 - **Medial `ွ` After `ျ` / `ြ` (`ါ` $\rightarrow$ `ွ`):**
   - Since `ါ` (`g`) is never used after `ျ` or `ြ`, pressing `g` after `ျ`/`ြ` (including with `ေ`) automatically converts to `ွ`:
     - `aujg` $\rightarrow$ **`ကြွေ`**
