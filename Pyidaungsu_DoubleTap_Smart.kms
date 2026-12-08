@@ -11,6 +11,10 @@
 
 // Character sets (matching Pyidaungsu MM.km2)
 $tall_aa_cons = U1001 + U1002 + U1004 + U1012 + U1015 + U101D
+$round_aa_cons = U1000 + U1003 + U1005 + U1006 + U1007 + U1008 + U1009 + U100A + \
+                 U100B + U100C + U100D + U100E + U100F + U1010 + U1011 + U1013 + \
+                 U1014 + U1016 + U1017 + U1018 + U1019 + U101A + U101B + U101C + \
+                 U1020 + U101E + U101F + U1021
 $u_keys = "kl"
 $u_chars = U102F + U1030
 $i_keys = "dD"
@@ -148,10 +152,10 @@ U103C + 'j' => U1032
 U102F + 'k' => U1012
 U1030 + 'l' => U1013
 U1038 + ';' => U1002
-$tall_aa_cons[*] + U1026 + ("DT_M") + 'm' => $tall_aa_cons[$1] + U102B + U1026
+U102B + U1026 + ("DT_M2") + 'm' => U102B + U1026
 U1026 + ("DT_M") + 'm' => U102C + U1026
 U102C + 'm' => U1026 + ("DT_M")
-U102B + 'm' => U1026 + ("DT_M")
+U102B + 'm' => U102B + U1026 + ("DT_M2")
 
 // ============================================================
 // Base Pyidaungsu MM Rules
@@ -261,6 +265,9 @@ U1047 + $base_chars[*] + $virama_keys[*] => U101B + $base_chars[$2] + $virama_ch
 U1048 + $base_chars[*] + $virama_keys[*] => U1002 + $base_chars[$2] + $virama_chars[$3]
 U1044 + U1004 + U103A + ';' => U104E + U1004 + U103A + U1038
 // Smart: ါ (g) after ျ/ြ (or ျေ/ြေ) => ွ (e.g. ကြွေ, ကျွေး)
+U103D + ("DT_GW") + 'g' => U103D
+$round_aa_cons[*] + 'g' => $round_aa_cons[$1] + U103D + ("DT_GW")
+$round_aa_cons[*] + U1031 + 'g' => $round_aa_cons[$1] + U103D + U1031 + ("DT_GW")
 U103B + 'g' => U103B + U103D
 U103C + 'g' => U103C + U103D
 U103B + U1031 + 'g' => U103B + U103D + U1031

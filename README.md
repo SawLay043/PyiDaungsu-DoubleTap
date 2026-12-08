@@ -19,6 +19,9 @@ In addition to all double-tap shortcuts, the **Smart** version automatically fix
 - **Number-to-Letter Auto-Conversion (`၇` $\rightarrow$ `ရ`, `၀` $\rightarrow$ `ဝ`, `၈` $\rightarrow$ `ဂ`):**
   - **`ေ` + `၇` / `၀` / `၈` $\rightarrow$ `ရေ` / `ဝေ` / `ဂေ`:** Since `ေ` is never used before a Burmese digit, typing `a7muf` (`ေ` + `၇` + `ာ` + `က` + `်`) automatically produces **`ရောက်`** instead of `ေ၇◌ာက်`.
   - **`၇` / `၀` / `၈` + vowel, medial, or a-thet $\rightarrow$ `ရ` / `ဝ` / `ဂ`:** e.g. `7m` $\rightarrow$ `ရာ`, `0m` $\rightarrow$ `ဝါ`, `8m` $\rightarrow$ `ဂါ` (while `77` $\rightarrow$ `ရ` and `777` $\rightarrow$ `၇၇` still work).
+- **Smart `ွ` (`g`) & `ဦ` (`m`):**
+  - **`g` (`ါ`) after non-tall-aa consonants $\rightarrow$ `ွ`:** e.g. `ogm;` $\rightarrow$ **`သွား`**, `awg` $\rightarrow$ **`တွေ`** (since `ါ` is only used after `ခ ဂ င ဒ ပ ဝ`).
+  - **`ါ` + single `m` $\rightarrow$ `ါဦ`:** e.g. `aeymm;` $\rightarrow$ **`နေပါဦး`** (saves one `m` tap).
 - **Medial `ွ` After `ျ` / `ြ` (`ါ` $\rightarrow$ `ွ`):**
   - Since `ါ` (`g`) is never used after `ျ` or `ြ`, pressing `g` after `ျ`/`ြ` (including with `ေ`) automatically converts to `ွ`:
     - `aujg` $\rightarrow$ **`ကြွေ`**
