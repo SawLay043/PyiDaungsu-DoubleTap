@@ -49,6 +49,8 @@ U1010 + 'w' => U101D + ("DT_W")
 
 // Essential conflict-free medial, vowel & sign double-taps
 U1005 + U25CC + U103B + 's' => U1005 + U103E
+U103B + U103D + U1031 + 's' => U103D + U103E + U1031
+U103B + U103D + 's' => U103D + U103E
 U103B + U1031 + 's' => U103E + U1031
 U103B + 's' => U103E
 U102D + 'd' => U102E
@@ -58,6 +60,9 @@ U102B + 'g' => U103D
 U1037 + 'h' => U1036
 U101E + U25CC + U103C + 'j' => U101E + U1032
 U101E + U1031 + U25CC + U103C + 'j' => U101E + U1031 + U1032
+U103C + U103D + U103E + 'j' => U103D + U103E + U1032
+U103C + U103D + 'j' => U103D + U1032
+U103C + U103E + 'j' => U103E + U1032
 U103C + U1031 + 'j' => U1031 + U1032
 U103C + 'j' => U1032
 
