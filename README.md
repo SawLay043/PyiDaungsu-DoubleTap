@@ -23,6 +23,8 @@ In addition to all double-tap shortcuts, the **Smart** version automatically fix
   - **`g` (`ါ`) after non-tall-aa consonants $\rightarrow$ `ွ`:** e.g. `ogm;` $\rightarrow$ **`သွား`**, `awg` $\rightarrow$ **`တွေ`** (since `ါ` is only used after `ခ ဂ င ဒ ပ ဝ`).
   - **`ါ` + single `m` $\rightarrow$ `ါဦ`:** e.g. `aeymm;` $\rightarrow$ **`နေပါဦး`** (saves one `m` tap).
   - **`်` / `ံ` / `း` + single `m` $\rightarrow$ `ဦ`:** e.g. `ကြည့်` + `m;` $\rightarrow$ **`ကြည့်ဦး`**, `သွား` + `m;` $\rightarrow$ **`သွားဦး`**.
+  - **`j` (`ြ`) after non-`ြ` consonants $\rightarrow$ `ဲ`:** e.g. `ej` $\rightarrow$ **`နဲ`**, `tj` $\rightarrow$ **`အဲ`**, `vj` $\rightarrow$ **`လဲ`**, `7j` $\rightarrow$ **`ရဲ`**.
+  - **`s` (`ျ`) after `ရ` / `ည` / `ဝ` / `ယ` $\rightarrow$ `ှ`:** e.g. `7s` $\rightarrow$ **`ရှ`**, `ns` $\rightarrow$ **`ညှ`**, `a7s` $\rightarrow$ **`ရှေ`** (`န` kept for `နျူကလီးယား`).
 - **Medial `ွ` After `ျ` / `ြ` (`ါ` $\rightarrow$ `ွ`):**
   - Since `ါ` (`g`) is never used after `ျ` or `ြ`, pressing `g` after `ျ`/`ြ` (including with `ေ`) automatically converts to `ွ`:
     - `aujg` $\rightarrow$ **`ကြွေ`**
