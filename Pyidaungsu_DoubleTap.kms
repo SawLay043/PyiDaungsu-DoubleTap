@@ -207,6 +207,8 @@ $medial_keys[*] => $medial_chars[$1]
 
 // Pre-vowel 'ေ' (U1031) reordering
 U200C + U1031 + $base_keys[*] => $base_chars[$3] + U1031
+U200C + U1031 + $base_chars[*] => $base_chars[$3] + U1031
+U200C + U1031 + U1029 => U1029 + U1031
 U1031 + U1039 + $base_keys[*] => U1039 + $base_chars[$3] + U1031
 U1031 + $medial_keys[*] => $medial_chars[$2] + U1031
 
