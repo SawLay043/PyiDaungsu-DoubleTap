@@ -104,15 +104,18 @@ Tap any unshifted key twice in a row to type its `Shift` counterpart without hol
 
 ## How to Use
 
+### KeyMagic v3
+1. Open **KeyMagic 3** $\rightarrow$ **Keyboards** $\rightarrow$ **Add / Import**.
+2. Select the `.km2` file (or open the `.kms` file in **Create Keyboard** $\rightarrow$ **Convert & Import**).
+
 ### KeyMagic v2 (Windows)
+> [!WARNING]
+> KeyMagic v2 has engine limitations and may have compatibility issues—for example, typing `.` followed by `Shift+.` (`။`) may not produce `.။` properly. **KeyMagic v3** is recommended for the best experience.
+
 1. Download the `.km2` file you want from [Releases](../../releases) (recommended: `Pyidaungsu_DoubleTap_Smart.km2`).
 2. Open **KeyMagic** from the system tray.
 3. Add/import the `.km2` file.
 4. Switch your active layout to **Pyidaungsu MM (Double Tap Smart)** (or Standard / Minimalist).
-
-### KeyMagic v3 (untested)
-1. Open **KeyMagic 3** $\rightarrow$ **Keyboards** $\rightarrow$ **Add / Import**.
-2. Select the `.km2` file (or open the `.kms` file in **Create Keyboard** $\rightarrow$ **Convert & Import**).
 
 ## Project Files
 - `Pyidaungsu_DoubleTap_Smart.kms` / `Pyidaungsu_DoubleTap_Smart.km2` — Smart variant (KM2 v1.4).
