@@ -55,6 +55,7 @@ It includes every double-tap shortcut from [Standard](standard.md), plus context
 - **Smart `k` (`ု` $\rightarrow$ `ဒ`) & `l` (`ူ` $\rightarrow$ `ဓ`) after `ေ`:**
   - **`ေ` alone + `k` (`a + k`) $\rightarrow$ `ဒေ`** (`ဒေသ`), and **`...ေ` + `k` (`a + w + k`) $\rightarrow$ `တေဒ`** (`ဝေဒနာ`, `ဗေဒ`), with habitual `kk` absorbed.
   - **`ေ` alone + `l` (`a + l`) $\rightarrow$ `ဓေ`**, and **`...ေ` + `l` (`a + w + l`) $\rightarrow$ `တေဓ`** (`နိသေဓ`, `သုမေဓာ`), with habitual `ll` absorbed.
+  - **`ု` + `ိ` / `ီ` (`k + d` / `k + dd`) $\rightarrow$ `ဒိ` / `ဒီ`** and **`ူ` + `ိ` / `ီ` (`l + d` / `l + dd`) $\rightarrow$ `ဓိ` / `ဓီ`** *(since `ုိ` and `ူိ` never exist in Burmese)*.
 
 ### 4. Orthography & Punctuation
 - `ဥ` + `ီ` (`UD`) or `ဥ` + `ိိ` (`Udd`) $\rightarrow$ **`ဦ`**
