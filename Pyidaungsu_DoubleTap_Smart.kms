@@ -234,6 +234,7 @@ U1031 + $medial_keys[*] => $medial_chars[$2] + U1031
 U101E + 'j' => U1029 + ("DT_OJ")
 U101E + U1031 + 'j' => U1029 + U1031
 U1025 + 'D' => U1026
+U1018 + U1018 + 'f' => U1018 + U101A + U103A
 U1029 + U1031 + U102C + 'f' => U102A
 U1025 + 'f' => U1009 + U103A
 U1025 + 'm' => U1009 + U102C
@@ -350,7 +351,6 @@ U103B + 'g' => U103B + U103D
 U103C + 'g' => U103C + U103D
 U103B + U1031 + 'g' => U103B + U103D + U1031
 U103C + U1031 + 'g' => U103C + U103D + U1031
-U1025 + 'D' => U1026
 
 // Medial ordering
 U103D + $ya_ra_keys[*] => $ya_ra_chars[$2] + $1
