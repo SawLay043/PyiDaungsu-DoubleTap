@@ -63,11 +63,12 @@ It includes every double-tap shortcut from [Standard](standard.md), plus context
 - `ေဩာ်` $\rightarrow$ **`ဪ`**
 - `၄င်း` $\rightarrow$ **`၎င်း`** (`4if;`)
 - **Stacked-consonant & spelling auto-corrections (no `္` needed):**
-  - `ုကခ` / `ဒုကခ` $\rightarrow$ **`ဒုက္ခ`**, `ပဋိပကခ` $\rightarrow$ **`ပဋိပက္ခ`**
-  - `ပြသနာ` / `ပြသာနာ` $\rightarrow$ **`ပြဿနာ`**
+  - Standalone `ုခ` / `ဒုခ` / `ုကခ` / `ဒုကခ` $\rightarrow$ **`ဒုက္ခ`** *(while `သုခ`, `မုခ်`, etc. stay intact)*, `ပဋိပကခ` $\rightarrow$ **`ပဋိပက္ခ`**
+  - `ပြသနာ` / `ပြသာနာ` $\rightarrow$ **`ပြဿနာ`**, `ပစစည်း` / `ပစ်စည်း` $\rightarrow$ **`ပစ္စည်း`**, `တိရစဆာန်` / `တိရစ်ဆာန်` $\rightarrow$ **`တိရစ္ဆာန်`**
+  - `မနတလေး` / `မန်တလေး` $\rightarrow$ **`မန္တလေး`**, `သတတဝါ` / `သတ်တဝါ` $\rightarrow$ **`သတ္တဝါ`**, `မိတတူ` / `မိတ်တူ` $\rightarrow$ **`မိတ္တူ`**
   - `ဂြိုလ်` $\rightarrow$ **`ဂြိုဟ်`**
-  - `မင်ဂလာ` $\rightarrow$ **`မင်္ဂလာ`**, `သင်ဘော` $\rightarrow$ **`သင်္ဘော`**, `သင်ချာ` $\rightarrow$ **`သင်္ချာ`**, `စင်ကာပူ` $\rightarrow$ **`စင်္ကာပူ`**, `အင်ကျီ` $\rightarrow$ **`အင်္ကျီ`**
-  - `င` + `ff` $\rightarrow$ **`င်္`** (kinzi, e.g. `အင်္ဂါ`, `သင်္ကြန်`, no `Shift+f` needed)
+  - `မင်ဂလာ` $\rightarrow$ **`မင်္ဂလာ`**, `သင်ဘော` $\rightarrow$ **`သင်္ဘော`**, `သင်ချာ` $\rightarrow$ **`သင်္ချာ`**, `စင်ကာပူ` $\rightarrow$ **`စင်္ကာပူ`**, `အင်ကျီ` $\rightarrow$ **`အင်္ကျီ`**, `အင်ဂါ` $\rightarrow$ **`အင်္ဂါ`**, `အင်ဂလိပ်` $\rightarrow$ **`အင်္ဂလိပ်`**, `သင်ကြန်` / `သင်းကြန်` $\rightarrow$ **`သင်္ကြန်`**, `ဘင်ဂလား` $\rightarrow$ **`ဘင်္ဂလား`**, `တနင်ဂနွေ` $\rightarrow$ **`တနင်္ဂနွေ`**
+  - `င` + `ff` $\rightarrow$ **`င်္`** (kinzi, no `Shift+f` needed), and `k` / `l` / `;` right after `္` (or `င်္`) automatically type **`ဒ`** / **`ဓ`** / **`ဂ`** (e.g. `အင်္` + `;` $\rightarrow$ `အင်္ဂ`, `ဗုဒ္` + `l` $\rightarrow$ `ဗုဒ္ဓ`)
   - `ယောကျာ်း` $\rightarrow$ **`ယောက်ျား`**
 - `..` $\rightarrow$ `။`, and a 3rd `.` turns `။` into `...` (three ASCII dots).
 
