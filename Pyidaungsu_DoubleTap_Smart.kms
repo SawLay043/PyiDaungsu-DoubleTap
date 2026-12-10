@@ -41,6 +41,7 @@ $base_chars = U1006 + U1010 + U1014 + U1019 + U1021 + U1015 + U1000 + U1004 + U1
               U1018 + U100A + U1007 + U100C + U1003 + U1020 + U101A + U1009 + U1017 + U1012 + U1013
 $medial_keys = "sjGS"
 $medial_chars = U103B + U103C + U103D + U103E
+$visarga_prev = $base_chars + $medial_chars + U102B + U102C + U102D + U102E + U102F + U1030 + U1031 + U1032 + U1036 + U1037 + U1039 + U103A + U104E + U1025 + U1026 + U1029 + U102A + U104C + U104D + U104F
 
 // ============================================================
 // Double-Tap Rules: Every unshifted key -> Shift character
@@ -184,7 +185,6 @@ U102B + 'm' => U102B + U1026 + ("DT_M2")
 'J' => U1032
 'H' => U1036
 'h' => U1037
-';' => U1038
 'f' => U103A
 'F' => U1039
 'E' => U1023
@@ -242,6 +242,12 @@ U103C + U101A + ("DT_B") + 'f' => U103C + U101A + U103A
 U103D + U101A + ("DT_B") + 'f' => U103D + U101A + U103A
 U103E + U101A + ("DT_B") + 'f' => U103E + U101A + U103A
 U101A + ("DT_B") + 'f' => U1018 + U101A + U103A
+U102D + U102F + U1018 + 'f' => U102D + U102F + U101A + U103A
+$base_chars[*] + U1018 + 'f' => $1 + U101A + U103A
+U103B + U1018 + 'f' => U103B + U101A + U103A
+U103C + U1018 + 'f' => U103C + U101A + U103A
+U103D + U1018 + 'f' => U103D + U101A + U103A
+U103E + U1018 + 'f' => U103E + U101A + U103A
 U1029 + U1031 + U102C + 'f' => U102A
 U1025 + 'f' => U1009 + U103A
 U1025 + 'm' => U1009 + U102C
@@ -266,6 +272,12 @@ U1037 + $aa_keys[*] => $aa_chars[$2] + $1
 U1036 + 'J' => U1032 + U1036
 U1038 + 'h' => U1037 + U1038
 U103A + 'h' => U1037 + U103A
+
+U1002 + U1031 + ("DT_ES") + ';' => U1002 + U1031
+U200C + U1031 + ';' => U1002 + U1031 + ("DT_ES")
+U1002 + ("DT_SC") + ';' => U1002
+$visarga_prev[*] + ';' => $1 + U1038
+';' => U1002 + ("DT_SC")
 
 // Smart: ေ + ၀/၇/၈ => ဝေ/ရေ/ဂေ (no Burmese word uses ေ + digit)
 U101D + U1031 + ("DT_E0") + '0' => U101D + U1031
