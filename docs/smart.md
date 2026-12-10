@@ -66,7 +66,8 @@ It includes every double-tap shortcut from [Standard](standard.md), plus context
   - `ုကခ` / `ဒုကခ` $\rightarrow$ **`ဒုက္ခ`**, `ပဋိပကခ` $\rightarrow$ **`ပဋိပက္ခ`**
   - `ပြသနာ` / `ပြသာနာ` $\rightarrow$ **`ပြဿနာ`**
   - `ဂြိုလ်` $\rightarrow$ **`ဂြိုဟ်`**
-  - `မင်ဂလာ` $\rightarrow$ **`မင်္ဂလာ`**, `သင်ဘော` $\rightarrow$ **`သင်္ဘော`**, `သင်ချာ` $\rightarrow$ **`သင်္ချာ`**, `စင်ကာပူ` $\rightarrow$ **`စင်္ကာပူ`**
+  - `မင်ဂလာ` $\rightarrow$ **`မင်္ဂလာ`**, `သင်ဘော` $\rightarrow$ **`သင်္ဘော`**, `သင်ချာ` $\rightarrow$ **`သင်္ချာ`**, `စင်ကာပူ` $\rightarrow$ **`စင်္ကာပူ`**, `အင်ကျီ` $\rightarrow$ **`အင်္ကျီ`**
+  - `င` + `ff` $\rightarrow$ **`င်္`** (kinzi, e.g. `အင်္ဂါ`, `သင်္ကြန်`, no `Shift+f` needed)
   - `ယောကျာ်း` $\rightarrow$ **`ယောက်ျား`**
 - `..` $\rightarrow$ `။`, and a 3rd `.` turns `။` into `...` (three ASCII dots).
 
