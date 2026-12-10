@@ -2,7 +2,9 @@
 
 **File:** [`Pyidaungsu_DoubleTap_Smart.km2`](../Pyidaungsu_DoubleTap_Smart.km2) · **Source:** [`Pyidaungsu_DoubleTap_Smart.kms`](../Pyidaungsu_DoubleTap_Smart.kms)
 
-The **Smart (Recommended)** variant includes every double-tap shortcut from [Standard](standard.md), plus context-aware Burmese auto-corrections that reduce `Shift` presses and prevent common dotted-circle (`◌`) or spelling mistakes.
+The **Smart (Recommended)** variant is built with one goal in mind: **eliminating `Shift` usage as much as possible—or completely**—so you can type smoothly in a single unshifted flow without stopping to think about holding `Shift` or double-tapping.
+
+It includes every double-tap shortcut from [Standard](standard.md), plus context-aware Burmese rules that automatically turn single-tap keys (like `g` $\rightarrow$ `ွ`, `j` $\rightarrow$ `ဲ`, `s` $\rightarrow$ `ှ`, `h` $\rightarrow$ `ံ`, `၇` $\rightarrow$ `ရ`, `;` $\rightarrow$ `ဂ`) into the right character based on what you're typing.
 
 ---
 
@@ -14,6 +16,8 @@ The **Smart (Recommended)** variant includes every double-tap shortcut from [Sta
   - `7m` $\rightarrow$ `ရာ`, `0m` $\rightarrow$ `ဝါ`, `8m` $\rightarrow$ `ဂါ`
   - `7g` $\rightarrow$ **`ရွ`** (`7gg` stays `ရွ`, while `777` reverts to `၇၇`)
   - `7s` $\rightarrow$ `ရှ`, `0s` $\rightarrow$ `ဝှ`
+  - `7 + i + f` (`၇င်`) $\rightarrow$ **`ရင်`**
+  - `7 + 7 + i + f` (`၇၇` flow) $\rightarrow$ **`ရရင်`** *(while `Shift+7` + `i + f` stays `ရင်`)*
   - `7` + consonant + `်` $\rightarrow$ `ရ...်` (e.g. `ရက်`, `ရန်`, `ရပ်`)
 - **`၇` + common verb endings $\rightarrow$ `ရ...`** *(leaves counters like `၇ခု`, `၇လ`, `၇နှစ်`, `၇ပတ်`, `၇တန်း`, `၇မိုင်` untouched)*:
   - `၇ပါ` (`7yg` / `7ym`) $\rightarrow$ **`ရပါ`**
@@ -29,7 +33,7 @@ The **Smart (Recommended)** variant includes every double-tap shortcut from [Sta
   - `၇ဘူ` (`7bl`) $\rightarrow$ **`ရဘူ`** (`ရဘူး`)
 
 ### 2. Smart `ွ` (`g`), `ဲ` (`j`), `ှ` (`s`), `ံ` (`h`), & `ဦ` (`m`)
-- **`g` (`ါ`) after non-tall-aa consonants $\rightarrow$ `ွ`:** e.g. `ogm;` $\rightarrow$ **`သွား`**, `awg` $\rightarrow$ **`တွေ`** (since `ါ` is only used after `ခ ဂ င ဒ ပ ဝ`).
+- **`g` (`ါ`) after non-tall-aa consonants $\rightarrow$ `ွ`:** e.g. `ogm;` $\rightarrow$ **`သွား`**, `awg` $\rightarrow$ **`တွေ`** (since `ါ` is only used after `ခ ဂ င ဒ ပ ဝ`). Habitual `gg` after `ွ`/`ွေ` and stray `g` after `ော` (`သော` + `g`) are absorbed so you don't get `တွေါ`, `နွေါ`, `သွေါ`, or `သောါ`.
 - **`g` (`ါ`) after `ျ` / `ြ` / `ှ` $\rightarrow$ `ွ`:** e.g. `aujg` $\rightarrow$ **`ကြွေ`**, `ujg` $\rightarrow$ **`ကြွ`**, `ausg` $\rightarrow$ **`ကျွေ`**, `မွှေး`, `နွှဲ`, `လွှာ`, `ရွှေ`.
 - **`မ` / `လ` / `န` + `ွ` + `s` (or `ျ` + `g`) $\rightarrow$ `ွှ`:** Typing `ွ` before `s` (`rgs` / `args`) or `s` before `g` (`rsg` / `arsg`) both produce **`မွှ`** / **`မွှေ`** (and **`လွှ`**, **`နွှ`**).
 - **`j` (`ြ`) after non-`ြ` consonants $\rightarrow$ `ဲ`:** e.g. `ej` $\rightarrow$ **`နဲ`**, `tj` $\rightarrow$ **`အဲ`**, `vj` $\rightarrow$ **`လဲ`**, `7j` $\rightarrow$ **`ရဲ`**.
@@ -43,9 +47,10 @@ The **Smart (Recommended)** variant includes every double-tap shortcut from [Sta
 - **`bbbf` (`ဘဘ်`) $\rightarrow$ `ဘယ်`**
 - **Standalone `bbf` $\rightarrow$ `ဘယ်`:** When `bbf` is typed at the start of a word or after a finished syllable, it becomes **`ဘယ်`**; after a consonant, medial (`ျ`, `ြ`, `ွ`, `ှ`), or `ို` (`ကိုယ်`), it stays **`...ယ်`** (`မယ်`, `တယ်`, `ကြယ်`, `ကိုယ်`).
 - **`Consonant / Medial / ို` + `b` + `f` (`တဘ်`, `ကဘ်`, `ကိုဘ်`) $\rightarrow$ `...ယ်`:** Types `တယ်`, `ကယ်`, `ကိုယ်` in one less tap (since `ဘ်` never follows a consonant/medial/`ို` in Burmese).
-- **Strict `;` (`း` vs `ဂ`):**
-  - `;` produces **`း`** (`U1038`) only after valid Burmese endings (`ါ`, `ာ` except `ေါ`/`ော`, `ီ`, `ူ`, `ေ` except standalone `ေ`, `ို`, `ံ`, `ဦ`, `င်`, `ဉ်`, `ည်`, `န်`, `မ်`).
-  - Everywhere else—including standalone `;`, `ေ + ;` (`ဂေ`), `ော + ;` (`ရောဂ`), bare consonants (`တ`, `ထ`, `ကြ`, `ချ`, `ပြ`, `ကျ`), and `ေ့` (`ကေ့`, `ပေ့`)—`;` becomes **`ဂ`**.
+- **Smart `;` (`း` $\rightarrow$ `ဂ`):**
+  - `;` alone still types **`း`** (`U1038`) so you can write or mention `း` normally, and `;;` double-taps to **`ဂ`**.
+  - When followed by a vowel, medial, or consonant + `်`, `;` automatically converts to **`ဂ`**: `;dk` $\rightarrow$ **`ဂို`**, `;m` $\rightarrow$ **`ဂါ`**, `;s` $\rightarrow$ **`ဂျ`** (`ဂျာနယ်`, `ဂျုံ`), `;j` $\rightarrow$ **`ဂြ`** (`ဂြိုဟ်`), `;uf` $\rightarrow$ **`ဂက်`**.
+  - **`ေ` + `;` $\rightarrow$ `ဂေ`** (`a;` $\rightarrow$ `ဂေဟာ`), and `;` after `ော`, `ေါ`, or `ေ့` turns into **`ဂ`** (`ရောဂါ`, no `ပေါး`/`ရေား`/`ကေ့း`).
 
 ### 4. Orthography & Punctuation
 - `ဥ` + `ီ` (`UD`) or `ဥ` + `ိိ` (`Udd`) $\rightarrow$ **`ဦ`**
