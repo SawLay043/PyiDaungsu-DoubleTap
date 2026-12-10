@@ -51,6 +51,9 @@ It includes every double-tap shortcut from [Standard](standard.md), plus context
   - `;` alone still types **`း`** (`U1038`) so you can write or mention `း` normally, and `;;` double-taps to **`ဂ`**.
   - When followed by a vowel, medial, or consonant + `်`, `;` automatically converts to **`ဂ`**: `;dk` $\rightarrow$ **`ဂို`**, `;m` $\rightarrow$ **`ဂါ`**, `;s` $\rightarrow$ **`ဂျ`** (`ဂျာနယ်`, `ဂျုံ`), `;j` $\rightarrow$ **`ဂြ`** (`ဂြိုဟ်`), `;uf` $\rightarrow$ **`ဂက်`**.
   - **`ေ` + `;` $\rightarrow$ `ဂေ`** (`a;` $\rightarrow$ `ဂေဟာ`), and `;` after `ော`, `ေါ`, or `ေ့` turns into **`ဂ`** (`ရောဂါ`, no `ပေါး`/`ရေား`/`ကေ့း`).
+- **Smart `k` (`ု` $\rightarrow$ `ဒ`) & `l` (`ူ` $\rightarrow$ `ဓ`) after `ေ`:**
+  - **`ေ` alone + `k` (`a + k`) $\rightarrow$ `ဒေ`** (`ဒေသ`), and **`...ေ` + `k` (`a + w + k`) $\rightarrow$ `တေဒ`** (`ဝေဒနာ`, `ဗေဒ`), with habitual `kk` absorbed.
+  - **`ေ` alone + `l` (`a + l`) $\rightarrow$ `ဓေ`**, and **`...ေ` + `l` (`a + w + l`) $\rightarrow$ `တေဓ`** (`နိသေဓ`, `သုမေဓာ`), with habitual `ll` absorbed.
 
 ### 4. Orthography & Punctuation
 - `ဥ` + `ီ` (`UD`) or `ဥ` + `ိိ` (`Udd`) $\rightarrow$ **`ဦ`**
@@ -59,6 +62,12 @@ It includes every double-tap shortcut from [Standard](standard.md), plus context
 - `သြ` $\rightarrow$ **`ဩ`** (`oj`), while `ojj` still gives **`သဲ`**
 - `ေဩာ်` $\rightarrow$ **`ဪ`**
 - `၄င်း` $\rightarrow$ **`၎င်း`** (`4if;`)
+- **Stacked-consonant & spelling auto-corrections (no `္` needed):**
+  - `ုကခ` / `ဒုကခ` $\rightarrow$ **`ဒုက္ခ`**, `ပဋိပကခ` $\rightarrow$ **`ပဋိပက္ခ`**
+  - `ပြသနာ` / `ပြသာနာ` $\rightarrow$ **`ပြဿနာ`**
+  - `ဂြိုလ်` $\rightarrow$ **`ဂြိုဟ်`**
+  - `မင်ဂလာ` $\rightarrow$ **`မင်္ဂလာ`**, `သင်ဘော` $\rightarrow$ **`သင်္ဘော`**, `သင်ချာ` $\rightarrow$ **`သင်္ချာ`**, `စင်ကာပူ` $\rightarrow$ **`စင်္ကာပူ`**
+  - `ယောကျာ်း` $\rightarrow$ **`ယောက်ျား`**
 - `..` $\rightarrow$ `။`, and a 3rd `.` turns `။` into `...` (three ASCII dots).
 
 ---
