@@ -6,8 +6,6 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout family for **KeyMagic (v2 & 
 
 - **Double-Tap for `Shift`:** Tap any unshifted key twice (e.g. `ww` $\rightarrow$ `ဝ`, `jj` $\rightarrow$ `ဲ`, `77` $\rightarrow$ `ရ`) instead of holding `Shift`.
 - **Triple-Tap Revert:** Need a real doubled character like `တတိယ` or `၇၇`? Tap the key a 3rd time (`www` $\rightarrow$ `တတ`, `777` $\rightarrow$ `၇၇`).
-- **Pre-Vowel `ေ` Reordering:** Typing `ေ` (`a`) before a doubled key reorders automatically (e.g. `aww` $\rightarrow$ `ဝေ`, `avss` $\rightarrow$ `လှေ`).
-- **Full Pyidaungsu Compatibility:** Automatic `ါ`/`ာ` selection after `ခ ဂ င ဒ ပ ဝ`, standard medial/vowel reordering, Smart Backspace, and **KM2 v1.4** binary format.
 
 ---
 
