@@ -18,4 +18,4 @@ The **Minimalist** variant is designed for traditional Pyidaungsu typists who wa
 | `h` | ့ | ံ | — |
 | `j` | ြ | ဲ | — |
 
-All other keys behave identically to standard **Pyidaungsu MM**, including automatic `ါ`/`ာ` selection, medial/vowel reordering, and Smart Backspace.
+All other keys behave identically to standard **Pyidaungsu MM**.

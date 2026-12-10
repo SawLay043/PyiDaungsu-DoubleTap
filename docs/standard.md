@@ -64,5 +64,3 @@ Tap any unshifted key twice in a row to type its `Shift` counterpart without hol
 ## Additional Behaviors
 
 - **Triple-Tap Revert:** For consonants, numbers, and punctuation (`www` $\rightarrow$ `တတ`, `777` $\rightarrow$ `၇၇`, `...` $\rightarrow$ `..`), tapping a 3rd time reverts to two unshifted characters. Guarded by `DT_*` switches so typing `Shift+w` then `w` (`ဝတ`) does **not** trigger a revert.
-- **Pre-Vowel `ေ` + Double-Tap:** Typing `ေ` (`a`) followed by a doubled key reorders properly (e.g. `aww` $\rightarrow$ `ဝေ`, `avss` $\rightarrow$ `လှေ`).
-- **Full Pyidaungsu MM Compatibility:** Automatic `ါ`/`ာ` selection after `ခ ဂ င ဒ ပ ဝ`, standard medial/vowel reordering, Smart Backspace, and **KM2 v1.4** binary format.
