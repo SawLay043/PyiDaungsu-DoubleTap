@@ -17,7 +17,7 @@ $round_aa_cons = U1000 + U1003 + U1005 + U1006 + U1007 + U1008 + U1009 + U100A +
                  U1020 + U101E + U101F + U1021
 $no_ra_cons = U1005 + U1006 + U1007 + U100A + U1011 + U1014 + U1018 + \
               U101A + U101B + U101C + U101D + U101F + U1021
-$no_ya_cons = U100A + U101A + U101B + U101D
+$no_ya_cons = U1004 + U100A + U1014 + U101A + U101B + U101D
 $u_keys = "kl"
 $u_chars = U102F + U1030
 $i_keys = "dD"
@@ -290,12 +290,17 @@ $no_ya_cons[*] + 's' => $no_ya_cons[$1] + U103E + ("DT_S2")
 $no_ya_cons[*] + U1031 + 's' => $no_ya_cons[$1] + U103E + U1031 + ("DT_S2")
 $base_chars[*] + 'h' => $base_chars[$1] + U1036
 U103D + ("DT_GW") + 'g' => U103D
+U103D + U103E + ("DT_GW") + 'g' => U103D + U103E
+U103D + U103E + U1031 + ("DT_GW") + 'g' => U103D + U103E + U1031
 $round_aa_cons[*] + 'g' => $round_aa_cons[$1] + U103D + ("DT_GW")
 $round_aa_cons[*] + U1031 + 'g' => $round_aa_cons[$1] + U103D + U1031 + ("DT_GW")
+$round_aa_cons[*] + U103E + 'g' => $round_aa_cons[$1] + U103D + U103E + ("DT_GW")
+$round_aa_cons[*] + U103E + U1031 + 'g' => $round_aa_cons[$1] + U103D + U103E + U1031 + ("DT_GW")
 U103B + 'g' => U103B + U103D
 U103C + 'g' => U103C + U103D
 U103B + U1031 + 'g' => U103B + U103D + U1031
 U103C + U1031 + 'g' => U103C + U103D + U1031
+U1025 + 'D' => U1026
 
 // Medial ordering
 U103D + $ya_ra_keys[*] => $ya_ra_chars[$2] + $1
