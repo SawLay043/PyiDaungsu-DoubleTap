@@ -52,10 +52,11 @@ It includes every double-tap shortcut from [Standard](standard.md), plus context
   - When followed by a vowel, medial, or consonant + `်`, `;` automatically converts to **`ဂ`**: `;dk` $\rightarrow$ **`ဂို`**, `;m` $\rightarrow$ **`ဂါ`**, `;s` $\rightarrow$ **`ဂျ`** (`ဂျာနယ်`, `ဂျုံ`), `;j` $\rightarrow$ **`ဂြ`** (`ဂြိုဟ်`), `;uf` $\rightarrow$ **`ဂက်`**.
   - **`ေ` + `;` $\rightarrow$ `ဂေ`** (`a;` $\rightarrow$ `ဂေဟာ`), and `;` after `ော`, `ေါ`, or `ေ့` turns into **`ဂ`** (`ရောဂါ`, no `ပေါး`/`ရေား`/`ကေ့း`).
   - **`ိ` + `;` $\rightarrow$ `ီး` & `ု` + `;` $\rightarrow$ `ူး`:** Since `ိး` and bare `ုး` don't exist in Burmese, `ကြိ` + `;` $\rightarrow$ **`ကြီး`**, `ကျိ` + `;` $\rightarrow$ **`ကျီး`**, `ဘု` + `;` $\rightarrow$ **`ဘူး`** (while `ို` + `;` stays **`ိုး`**, e.g. `ကိုး`).
-- **Smart `k` (`ု` $\rightarrow$ `ဒ`) & `l` (`ူ` $\rightarrow$ `ဓ`) after `ေ`:**
+- **Smart `k` (`ု` $\rightarrow$ `ဒ`) & `l` (`ူ` $\rightarrow$ `ဓ`):**
   - **`ေ` alone + `k` (`a + k`) $\rightarrow$ `ဒေ`** (`ဒေသ`), and **`...ေ` + `k` (`a + w + k`) $\rightarrow$ `တေဒ`** (`ဝေဒနာ`, `ဗေဒ`), with habitual `kk` absorbed.
   - **`ေ` alone + `l` (`a + l`) $\rightarrow$ `ဓေ`**, and **`...ေ` + `l` (`a + w + l`) $\rightarrow$ `တေဓ`** (`နိသေဓ`, `သုမေဓာ`), with habitual `ll` absorbed.
-  - **`ု` + `ိ` / `ီ` (`k + d` / `k + dd`) $\rightarrow$ `ဒိ` / `ဒီ`** and **`ူ` + `ိ` / `ီ` (`l + d` / `l + dd`) $\rightarrow$ `ဓိ` / `ဓီ`** *(since `ုိ` and `ူိ` never exist in Burmese)*.
+  - **Single-tap `k`/`l` + vowel/medial $\rightarrow$ `ဒ`/`ဓ`:** `k + m` $\rightarrow$ **`ဒါ`** (`ဒါပေမဲ့`, `ပဒါး`), `l + m` $\rightarrow$ **`ဓာ`** (`ဓာတ်`, `ပဓာန`, `အဘိဓာန်`), `k + d/D` $\rightarrow$ **`ဒိ`/`ဒီ`** (`နဒီ`, while `<Consonant> + k + d` stays **`ို`**, e.g. `ကို`), `l + d/D` $\rightarrow$ **`ဓိ`/`ဓီ`** (`အဓိက`, `သမာဓိ`), `k/l + j` $\rightarrow$ **`ဒြ`/`ဓြ`** (`ဒြပ်`, `jj` $\rightarrow$ `ဒဲ`/`ဓဲ`), and `k/l + g` $\rightarrow$ **`ဒါ`/`ဓွ`** (`kgg` $\rightarrow$ `ဒွ`). Pressing a 2nd `m` after a consonant safely reverts to `ဦ` (e.g. `လူဦးရေ`, `ခုဦး`), and `ို` (`ကိုဦး`, `ကိုဒ`) is guarded.
+  - **Context-aware 3-tap `C + kkk` (`Cဒု` vs `Cုဒ`) & `C + lll` (`Cဓူ` vs `Cူဓ`):** Stays **`Cဒု`** before consonants (e.g. **`ပဒုမ္မာ`** via `ykkkrffrm`), and automatically pivots to **`Cုဒ`** when followed by `်`/`္` (`ပုဒ်`, `ဗုဒ္ဓ`, `သုဒ္ဓ`, `သမုဒ္ဒရာ`, `မုဒ်`, `ကုဒ်`), `ိ`/`ီ` (`မုဒိတာ`, `မုဒိမ်း`), a 4th `k` (`မုဒုံ`), `ြ`/`ဲ` (`မုဒြာ`), or other vowels/medials (while `ပဒို` typed as `ykkdk` stays `ပဒို`). Symmetrically resolves `C + lll` (`Cဓူ` vs `Cူဓ`).
 
 ### 4. Orthography & Punctuation
 - `ဥ` + `ီ` (`UD`) or `ဥ` + `ိိ` (`Udd`) $\rightarrow$ **`ဦ`**
@@ -70,7 +71,7 @@ It includes every double-tap shortcut from [Standard](standard.md), plus context
   - `မနတလေး` / `မန်တလေး` $\rightarrow$ **`မန္တလေး`**, `သတတဝါ` / `သတ်တဝါ` $\rightarrow$ **`သတ္တဝါ`**, `မိတတူ` / `မိတ်တူ` $\rightarrow$ **`မိတ္တူ`**
   - `ဂြိုလ်` $\rightarrow$ **`ဂြိုဟ်`**
   - `မင်ဂလာ` $\rightarrow$ **`မင်္ဂလာ`**, `သင်ဘော` $\rightarrow$ **`သင်္ဘော`**, `သင်ချာ` $\rightarrow$ **`သင်္ချာ`**, `စင်ကာပူ` $\rightarrow$ **`စင်္ကာပူ`**, `အင်ကျီ` $\rightarrow$ **`အင်္ကျီ`**, `အင်ဂါ` / `အင်းါ` (`tif;g`) $\rightarrow$ **`အင်္ဂါ`**, `အင်ဂလိပ်` $\rightarrow$ **`အင်္ဂလိပ်`**, `သင်ကြန်` / `သင်းကြန်` $\rightarrow$ **`သင်္ကြန်`**, `ဘင်ဂလား` $\rightarrow$ **`ဘင်္ဂလား`**, `တနင်ဂနွေ` $\rightarrow$ **`တနင်္ဂနွေ`**, `တနင်သာရီ` / `တနင်းသာရီ` $\rightarrow$ **`တနင်္သာရီ`**
-  - `င` + `ff` $\rightarrow$ **`င်္`** (kinzi, no `Shift+f` needed), and `k` / `l` / `;` right after `္` (or `င်္`) automatically type **`ဒ`** / **`ဓ`** / **`ဂ`** (e.g. `အင်္` + `;` $\rightarrow$ `အင်္ဂ`, `ဗုဒ္` + `l` or `ဗဒ္` + `l` $\rightarrow$ **`ဗုဒ္ဓ`**)
+  - `င` + `ff` $\rightarrow$ **`င်္`** (kinzi, no `Shift+f` needed), and `k` / `l` / `;` right after `္` (or `င်္`) automatically type **`ဒ`** / **`ဓ`** / **`ဂ`** with habitual double-taps (`kk`/`ll`/`;`) absorbed (e.g. `အင်္` + `;` or `;;` $\rightarrow$ `အင်္ဂ`, `ဗုဒ္` + `l` or `ll` $\rightarrow$ **`ဗုဒ္ဓ`**, `သမုဒ္` + `k` or `kk` $\rightarrow$ **`သမုဒ္ဒ`**)
   - `ယောကျာ်း` $\rightarrow$ **`ယောက်ျား`**
 - `..` $\rightarrow$ `။`, and a 3rd `.` turns `။` into `...` (three ASCII dots).
 
