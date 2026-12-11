@@ -44,7 +44,7 @@ It includes every double-tap shortcut from [Standard](standard.md), plus context
 - **`်` / `ံ` / `း` + single `m` $\rightarrow$ `ဦ`:** e.g. `ကြည့်` + `m;` $\rightarrow$ **`ကြည့်ဦး`**, `သွား` + `m;` $\rightarrow$ **`သွားဦး`**.
 
 ### 3. `ဘယ်` / `...ယ်` & `;` (`း` vs `ဂ`) Shortcuts
-- **`bbbf` (`ဘဘ်`) $\rightarrow$ `ဘယ်`**
+- **`bbbf` (`ဘဘ်`) $\rightarrow$ `ဘယ်`**, **`wwf` (`ဝ်`) $\rightarrow$ `ဝတ်`** *(so `ဝတ်`, `အဝတ်`, `ဝတ္ထု` work in pure double-tap while `wwwf` stays `တတ်`)*
 - **Standalone `bbf` $\rightarrow$ `ဘယ်`:** When `bbf` is typed at the start of a word or after a finished syllable, it becomes **`ဘယ်`**; after a consonant, medial (`ျ`, `ြ`, `ွ`, `ှ`), or `ို` (`ကိုယ်`), it stays **`...ယ်`** (`မယ်`, `တယ်`, `ကြယ်`, `ကိုယ်`).
 - **`Consonant / Medial / ို` + `b` + `f` (`တဘ်`, `ကဘ်`, `ကိုဘ်`) $\rightarrow$ `...ယ်`:** Types `တယ်`, `ကယ်`, `ကိုယ်` in one less tap (since `ဘ်` never follows a consonant/medial/`ို` in Burmese).
 - **Smart `;` (`း` $\rightarrow$ `ဂ`):**
@@ -70,6 +70,7 @@ It includes every double-tap shortcut from [Standard](standard.md), plus context
   - `ပြသနာ` / `ပြသာနာ` $\rightarrow$ **`ပြဿနာ`**, `ပစစည်း` / `ပစ်စည်း` $\rightarrow$ **`ပစ္စည်း`**, `တိရစဆာန်` / `တိရစ်ဆာန်` $\rightarrow$ **`တိရစ္ဆာန်`**
   - `မနတလေး` / `မန်တလေး` $\rightarrow$ **`မန္တလေး`**, `သတတဝါ` / `သတ်တဝါ` $\rightarrow$ **`သတ္တဝါ`**, `မိတတူ` / `မိတ်တူ` $\rightarrow$ **`မိတ္တူ`**
   - `ကုမ်ပဏီ` / `ကုန်ပဏီ` / `ကုမပဏီ` / `ကုမ်ပနီ` / `ကုန်ပနီ` $\rightarrow$ **`ကုမ္ပဏီ`**, `တက်ကသိုလ်` $\rightarrow$ **`တက္ကသိုလ်`**, `ပုဂ်ဂလိက` / `ပုက်ဂလိက` $\rightarrow$ **`ပုဂ္ဂလိက`**, `အဓိပ်ပါယ်` $\rightarrow$ **`အဓိပ္ပာယ်`**, `သက်ကရာဇ်` $\rightarrow$ **`သက္ကရာဇ်`**, `ကမ်ဘာ` $\rightarrow$ **`ကမ္ဘာ`**, `သမ်မတ` $\rightarrow$ **`သမ္မတ`**, `မေတ်တာ` $\rightarrow$ **`မေတ္တာ`**, `ဝတ်ထု` $\rightarrow$ **`ဝတ္ထု`**, `သိပ်ပံ` $\rightarrow$ **`သိပ္ပံ`**, `စက်ကူ` $\rightarrow$ **`စက္ကူ`**, `စက်ကန့်` $\rightarrow$ **`စက္ကန့်`**, `စတုတ်ထ` $\rightarrow$ **`စတုတ္ထ`**, `အတ်တ` $\rightarrow$ **`အတ္တ`**, `သမုဒ်ဒရာ` $\rightarrow$ **`သမုဒ္ဒရာ`**, `သင်ချိုင်း` $\rightarrow$ **`သင်္ချိုင်း`**, `မိတ်ထီလာ` $\rightarrow$ **`မိတ္ထီလာ`**
+  - `သုဒသန` / `သဒုသန` / `သဒုဿန` $\rightarrow$ **`သုဒဿန`**, `ဒသန` $\rightarrow$ **`ဒဿန`** *(while `ဒသမ` stays intact)*, `ဝိပသနာ` $\rightarrow$ **`ဝိပဿနာ`**, `အဓိဌာန်` $\rightarrow$ **`အဓိဋ္ဌာန်`**, `ပြဌာန်း` $\rightarrow$ **`ပြဋ္ဌာန်း`**, `ပဌာန်း` $\rightarrow$ **`ပဋ္ဌာန်း`**, `ဥက်ကဌ` $\rightarrow$ **`ဥက္ကဋ္ဌ`**
   - `ဂြိုလ်` $\rightarrow$ **`ဂြိုဟ်`**
   - `မင်ဂလာ` $\rightarrow$ **`မင်္ဂလာ`**, `သင်ဘော` $\rightarrow$ **`သင်္ဘော`**, `သင်ချာ` $\rightarrow$ **`သင်္ချာ`**, `စင်ကာပူ` $\rightarrow$ **`စင်္ကာပူ`**, `အင်ကျီ` $\rightarrow$ **`အင်္ကျီ`**, `အင်ဂါ` / `အင်းါ` (`tif;g`) $\rightarrow$ **`အင်္ဂါ`**, `အင်ဂလိပ်` $\rightarrow$ **`အင်္ဂလိပ်`**, `သင်ကြန်` / `သင်းကြန်` $\rightarrow$ **`သင်္ကြန်`**, `ဘင်ဂလား` $\rightarrow$ **`ဘင်္ဂလား`**, `တနင်ဂနွေ` $\rightarrow$ **`တနင်္ဂနွေ`**, `တနင်သာရီ` / `တနင်းသာရီ` $\rightarrow$ **`တနင်္သာရီ`**
   - `င` + `ff` $\rightarrow$ **`င်္`** (kinzi, no `Shift+f` needed), and `k` / `l` / `;` right after `္` (or `င်္`) automatically type **`ဒ`** / **`ဓ`** / **`ဂ`** with habitual double-taps (`kk`/`ll`/`;`) absorbed (e.g. `အင်္` + `;` or `;;` $\rightarrow$ `အင်္ဂ`, `ဗုဒ္` + `l` or `ll` $\rightarrow$ **`ဗုဒ္ဓ`**, `သမုဒ္` + `k` or `kk` $\rightarrow$ **`သမုဒ္ဒ`**)
