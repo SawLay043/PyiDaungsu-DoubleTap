@@ -66,7 +66,7 @@ It includes every double-tap shortcut from [Standard](standard.md), plus context
 - `ေဩာ်` $\rightarrow$ **`ဪ`**
 - `၄င်း` $\rightarrow$ **`၎င်း`** (`4if;`)
 - **Stacked-consonant & spelling auto-corrections (no `္` needed):**
-  - Standalone `ုခ` / `ဒုခ` / `ုကခ` / `ဒုကခ` $\rightarrow$ **`ဒုက္ခ`** *(while `သုခ`, `မုခ်`, etc. stay intact)*, `ပဋိပကခ` $\rightarrow$ **`ပဋိပက္ခ`**
+  - `ဒုခ` / `ဒုကခ` / `ဒုက်ခ` $\rightarrow$ **`ဒုက္ခ`** *(while `လိုချင်`, `သုခ`, `မုခ်`, `အခုကခက်တယ်` stay intact)*, `ပဋိပကခ` $\rightarrow$ **`ပဋိပက္ခ`**
   - `ပြသနာ` / `ပြသာနာ` $\rightarrow$ **`ပြဿနာ`**, `ပစစည်း` / `ပစ်စည်း` $\rightarrow$ **`ပစ္စည်း`**, `တိရစဆာန်` / `တိရစ်ဆာန်` $\rightarrow$ **`တိရစ္ဆာန်`**
   - `မနတလေး` / `မန်တလေး` $\rightarrow$ **`မန္တလေး`**, `သတတဝါ` / `သတ်တဝါ` $\rightarrow$ **`သတ္တဝါ`**, `မိတတူ` / `မိတ်တူ` $\rightarrow$ **`မိတ္တူ`**
   - `ကုမ်ပဏီ` / `ကုန်ပဏီ` / `ကုမပဏီ` / `ကုမ်ပနီ` / `ကုန်ပနီ` $\rightarrow$ **`ကုမ္ပဏီ`**, `တက်ကသိုလ်` $\rightarrow$ **`တက္ကသိုလ်`**, `ပုဂ်ဂလိက` / `ပုက်ဂလိက` $\rightarrow$ **`ပုဂ္ဂလိက`**, `အဓိပ်ပါယ်` $\rightarrow$ **`အဓိပ္ပာယ်`**, `သက်ကရာဇ်` $\rightarrow$ **`သက္ကရာဇ်`**, `ကမ်ဘာ` $\rightarrow$ **`ကမ္ဘာ`**, `သမ်မတ` $\rightarrow$ **`သမ္မတ`**, `မေတ်တာ` $\rightarrow$ **`မေတ္တာ`**, `ဝတ်ထု` $\rightarrow$ **`ဝတ္ထု`**, `သိပ်ပံ` $\rightarrow$ **`သိပ္ပံ`**, `စက်ကူ` $\rightarrow$ **`စက္ကူ`**, `စက်ကန့်` $\rightarrow$ **`စက္ကန့်`**, `စတုတ်ထ` $\rightarrow$ **`စတုတ္ထ`**, `အတ်တ` $\rightarrow$ **`အတ္တ`**, `သမုဒ်ဒရာ` $\rightarrow$ **`သမုဒ္ဒရာ`**, `သင်ချိုင်း` $\rightarrow$ **`သင်္ချိုင်း`**, `မိတ်ထီလာ` $\rightarrow$ **`မိတ္ထီလာ`**
