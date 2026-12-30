@@ -46,6 +46,15 @@ A **Pyidaungsu MM** Myanmar Unicode keyboard layout family for **KeyMagic (v2 & 
 
 ---
 
+## Credits & Acknowledgments
+
+This project is a community-made double-tap extension built on top of the original Pyidaungsu Myanmar Unicode standard and KeyMagic ecosystem. Full credit goes to the original creators:
+
+- **Pyidaungsu Myanmar Unicode Layout & Standard:** Created and maintained by the **Myanmar Computer Federation (MCF)** and the **Myanmar NLP Team / Myanmar NLP Research Center**.
+- **KeyMagic & `Pyidaungsu MM` KeyMagic Layout:** Created by **Thant Thet Khin Zaw** ([@thantthet](https://github.com/thantthet)) — [KeyMagic](https://keymagic.net) ([`thantthet/keymagic-3`](https://github.com/thantthet/keymagic-3)) and [`thantthet/keymagic-keyboards`](https://github.com/thantthet/keymagic-keyboards), whose bundled `Pyidaungsu MM.km2` layout serves as the foundation for all variants in this repository.
+
+---
+
 I love creations, freedom, and helping out communities. I'm so broke and have lost a lot of hopes and dreams in my 20s. If this was useful somehow, please help me out by donating some leftover coins. Thank you!
 
 **EVM address**
